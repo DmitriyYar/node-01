@@ -1,0 +1,81 @@
+// @media print
+// @media screen and (max-width: 768px)
+// @media screen and (max-width: 480px)
+
+// bootstrap 5.1
+//  xs        sm       md   	lg     	  xl   	    xxl
+// <576px   ≥576px   ≥768px   ≥992px   ≥1200px   ≥1400px
+// Контейнер
+// 100%     540px 	  720px    960px    1140px    1320px
+
+// @media (min-width: 1200px) - ширина контейнера width: 1170px;
+// @media (min-width: 992px) - ширина контейнера width: 970px;
+// @media (min-width: 768px) - меню сворачивается
+
+// @media (max-width: 767px)
+// @media screen and (max-width: 767px)
+// @media screen and (min-width: 768px)
+// @media screen and (-webkit-min-device-pixel-ratio: 0)
+
+// @media (min-width: 768px) and (max-width: 991px)
+// @media (min-width: 992px) and (max-width: 1199px)
+
+// min-width:  768px - Этот медиа-запрос применяется, если выполняется условие:  ширина экрана >= 768px
+// max-width: 767px - Этот медиа-запрос применяется, если выполняется условие:  ширина экрана <= 768px
+
+// Media ( > or = )
+$breakpoint-xxl: 1400px;
+$breakpoint-xl: 1200px;
+$breakpoint-lg: 992px;
+$breakpoint-md: 768px;
+$breakpoint-sm: 576px;
+// Media ( < or = )
+$breakpoint-exsm: 576px;
+// Container
+$container-xxl: 1320px;
+$container-xl: 1140px;
+$container-lg: 960px;
+$container-md: 720px;
+$container-sm: 540px;
+
+@media (max-width: 1400px) {
+  .container {
+    max-width: $container-xl;
+  }
+}
+
+@media (max-width: 1200px) {
+  .container {
+    max-width: $container-lg;
+  }
+}
+
+// планшет альбомная ориентация
+@media (max-width: 992px) {
+  .container {
+    max-width: 850px;
+  }
+}
+
+// планшет книжная ориентация и телефон альбомная ориентация
+@media (max-width: 768px) {
+  .container {
+    max-width: $container-sm;
+  }
+}
+
+// телефон книжная ориентация
+@media (max-width: 576px) {
+  .container {
+    max-width: 100%;
+  }
+}
+
+@media (any-hover: hover) {
+}
+
+@media (hover: none) {
+  // .menu__item:hover {
+  //   background-color: green; /* Здесь указывается желаемый эффект при наведении. */
+  // }
+}
